@@ -241,7 +241,7 @@ text-align: center;
     border-right: 3px solid #3a4b92;
     padding-right: 5px;
     animation: blink 0.7s infinite;
-    font-size: 1.6em;
+    font-size: 1;
 }
 
 @keyframes blink {
@@ -525,7 +525,7 @@ color: #E2E8F0;
 @media (max-width: 1023px) {
     header {
         padding: 10px 50px; 
-        width: 60%; 
+        width: 100%; 
     }
 
     section {
@@ -610,7 +610,7 @@ color: #E2E8F0;
    
     footer {
         flex-direction: column;
-        gap: 15px;
+        gap: 20px;
         text-align: center;
     }
 }
